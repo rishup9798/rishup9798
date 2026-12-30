@@ -1,38 +1,31 @@
+<img src="map.svg" width="100%" alt="Repo galaxy: every arm is a language, every star a project"/>
+
+<br>
+
+<img src="about.svg" width="100%" alt="3rd year B.Tech student building full-stack, AI and cloud projects"/>
+
+<br>
+
 <p align="center">
-  <img src="repo-galaxy.webp" width="100%" alt="Animated 3D galaxy of Rishu Kumari's repositories. Featured: Model Forge, OpsHandoff, ShopMind AI, DhabaQueue and FoodPilot."/>
+  <a href="https://github.com/rishup9798/model-forge"><img src="model-forge.svg" width="49%" alt="model-forge"/></a>
+  <a href="https://github.com/rishup9798/OpsHandoff"><img src="opshandoff.svg" width="49%" alt="OpsHandoff"/></a>
+  <a href="https://github.com/rishup9798/ShopMind-AI"><img src="shopmind.svg" width="49%" alt="ShopMind-AI"/></a>
+  <a href="https://github.com/rishup9798/DhabaQueue"><img src="dhabaqueue.svg" width="49%" alt="DhabaQueue"/></a>
+  <a href="https://github.com/rishup9798/swiggy-foodpilot"><img src="foodpilot.svg" width="49%" alt="swiggy-foodpilot"/></a>
+  <a href="https://github.com/rishup9798/MeetingSummarizer"><img src="meeting-notes.svg" width="49%" alt="MeetingSummarizer"/></a>
 </p>
 
-<h1 align="center">Hi 👋, I'm Rishu Kumari</h1>
-<p align="center">3rd year B.Tech student · Python & C++ · DSA · Cloud & infrastructure</p>
+<br>
 
-## 🌟 Featured projects
+<img src="stack.svg" width="100%" alt="Python, C++, C, Java, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, MongoDB, PostgreSQL, AWS, Azure, GCP, Docker, Kubernetes, Linux"/>
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**Model Forge**](https://github.com/rishup9798/model-forge) | No-code research data analysis: upload a dataset, then clean, train, evaluate, explain and download a report | Python |
-| [**OpsHandoff**](https://github.com/rishup9798/OpsHandoff) | Shift handover and incident continuity for DevOps/SRE teams, so unresolved work isn't dropped | MongoDB · Express · React · Node.js |
-| [**ShopMind AI**](https://github.com/rishup9798/ShopMind-AI) | Retail demo where six AI agents suggest changes and a person approves each one (payments are simulated) | TypeScript · Python |
-| [**DhabaQueue**](https://github.com/rishup9798/DhabaQueue) | Restaurant queue with WhatsApp intake, live staff dashboard and order tracking | Node.js · PostgreSQL · Prisma · Socket.IO |
-| [**FoodPilot**](https://github.com/rishup9798/swiggy-foodpilot) · [live](https://swiggy-foodpilot.vercel.app/) | AI food concierge that picks from Swiggy and handles checkout in a chat | FastAPI · React · Claude · Supabase |
+<br>
 
-## 🧪 More to explore
+<img src="log.svg" width="100%" alt="Contributions over the last 26 weeks, current and longest streak"/>
 
-- [**Gesture Particle Sphere**](https://github.com/rishup9798/gesture-particle-sphere) · [live](https://rishup9798.github.io/gesture-particle-sphere/): 3,000 particles controlled by hand gestures
-- [**Breath Mirror**](https://github.com/rishup9798/breath-mirror) · [live](https://breath-mirror-1.vercel.app/breath-mirror.html): fog the screen with your breath, wipe it with a pinch
-- [**Meeting Notes Cleaner**](https://github.com/rishup9798/MeetingSummarizer) · [live](https://meetingnotescleaner.streamlit.app/): messy transcripts into decisions and action items
-- [**Drowsiness Detector**](https://github.com/rishup9798/drowsiness_detector): webcam alerts for eye closure and head nods
-- [**Spotify Analytics Dashboard**](https://github.com/rishup9798/PowerBI-Music-Dashboard): music trends in Power BI
-
-## 💻 Tech stack
-
-**Languages:** Python · C++ · C · Java · JavaScript · TypeScript<br>
-**Cloud & DevOps:** AWS · Azure · GCP · Docker · Kubernetes · Jenkins<br>
-**Tools:** Git · Linux · Bash · Arduino
-
-## 🌱 Right now
-
-Going deep on data structures and algorithms ([LeetCode](https://leetcode.com/u/rishup7/)) and exploring cloud architecture and DevOps. Open to collaborating on cloud and open source projects.
-
-## 🔗 Connect
-
-[LinkedIn](https://linkedin.com/in/rishu-pandey-290159376) · [Email](mailto:rishupandey9798@gmail.com) · [GitHub](https://github.com/rishup9798)
+<p align="center">
+  <a href="https://linkedin.com/in/rishu-pandey-290159376"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:rishupandey9798@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/u/rishup7/"><img src="https://img.shields.io/badge/LeetCode-1f2328?style=for-the-badge&logo=leetcode" alt="LeetCode"/></a>
+  <img src="https://komarev.com/ghpvc/?username=rishup9798&style=for-the-badge&label=Visitors&color=5b4bd6" alt="Profile views"/>
+</p>
